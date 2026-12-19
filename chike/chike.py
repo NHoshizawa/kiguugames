@@ -9,7 +9,6 @@ num0= [
 		]
 kigou=["クローバー","スペード","ハート","ダイヤ"]
 #from playsound import playsound
-game=0
 dpz=0
 i=0
 print("トランプゲームkiguu copyrighted(produced) by NoritsuguHoshizawa")
